@@ -38,7 +38,7 @@ Modem mfg (ublox, quectel, telit) [quectel]: quectel
 COM port (USB0, USB1, USB2, USB3, USB4) [USB2]: USB2
 ~~~
 
-Withotu interactive guide
+Without interactive guide. Set the manufacturer to quectel. Set the comport to USB2 and APN to lpiot.aer.net
 ~~~
 $ poetry run aeriscli --modemmfg quectel --comport USB2 --apn lpiot.aer.net
 ~~~
