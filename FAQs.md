@@ -119,7 +119,7 @@ Active time config: 00100101
 ~~~
 
 ### PSM testing mode
-Examples of all possible flags to set
+Examples of all possible flags to set. In this case, timeout is set to 500. PSM TAU is set 180. PSM AT at 30. Delay of 5 seconds
 ~~~
 $ poetry run aeriscli psm test --timeout 500 --psmtau 180 --psmat 30 --delay 5
 TAU config: 10000110
