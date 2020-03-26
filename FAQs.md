@@ -28,6 +28,8 @@ $ poetry run aeriscli packet lookup google.com
 ## Q & A
 
 ### Configuring modem
+
+Using interactive guide
 ~~~
 $ poetry run aeriscli config
 >> ATE0
@@ -36,12 +38,22 @@ Modem mfg (ublox, quectel, telit) [quectel]: quectel
 COM port (USB0, USB1, USB2, USB3, USB4) [USB2]: USB2
 ~~~
 
+Withotu interactive guide
+~~~
+$ poetry run aeriscli --modemmfg quectel --comport USB2 --apn lpiot.aer.net
+~~~
+
 ### Enabling edrx
 ~~~
 $ poetry run aeriscli edrx enable
 >> ATE0
 << OK
 edrx is now enabled for LTE-M
+~~~
+
+### Enabling edrx with time setting
+~~~
+$ poetry run aeriscli edrx enable --time 0000
 ~~~
 
 ### Entering AT commands
@@ -95,4 +107,30 @@ Active time config: 00001111
 << OK
 >> AT+QCFG="psm/urc",1
 << OK
+~~~
+
+### Enabling PSM mode with other flags
+Setting Tracking Area Update value to 300 and Active Time to 300
+~~~
+$ poetry run aeriscli psm enable --tau 300 --atime 300
+TAU config: 10001010
+Active time config: 00100101
+2020-03-26 15:47:26 PSM is enabled with TAU: 300 s and AT: 300 s
+~~~
+
+### PSM testing mode
+Examples of all possible flags to set
+~~~
+$ poetry run aeriscli psm test --timeout 500 --psmtau 180 --psmat 30 --delay 5
+TAU config: 10000110
+Active time config: 00001111
+2020-03-26 15:50:30 PSM is enabled with TAU: 180 s and AT: 30 s
+2020-03-26 15:50:30 Starting test for 500 seconds
+2020-03-26 15:50:30 Packet session active: 10.52.103.88
+2020-03-26 15:50:31 Listening on port: 3030
+2020-03-26 15:50:35 Sent echo command: {"delay":5000, "ip":"10.52.103.88","port":3030}
+2020-03-26 15:50:35 Starting to wait 500s for URC.
+2020-03-26 15:50:40 <<
+2020-03-26 15:50:40 << +QIURC: "recv",1,47,"192.168.42.9",3030
+2020-03-26 15:50:40 << {"delay":5000, "ip":"10.52.103.88","port":3030}
 ~~~
