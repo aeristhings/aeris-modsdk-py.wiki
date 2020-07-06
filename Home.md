@@ -2,6 +2,8 @@
 
 This package is intended to provide both an SDK and CLI for common radio modules.
 
+This is not production code. There is no formal support provided by Aeris for this SDK.
+
 ## Installation
 
 OS environments tested so far: 
