@@ -47,20 +47,22 @@ Options:
 Commands:
   config       Set up the configuration for using this tool
   edrx         eDRX commands
+  fw           firmware commands
+  http         HTTP commands
+  info         Module information
   interactive  Interactive mode
   modem        Modem information
   network      Network commands
   packet       Packet commands
   pi           pi commands
   psm          PSM commands
+  reset        Reset module
+  udp          UDP commands
+
 ~~~
 
 ## Configuration command
 For nearly all commands, you will need to configure the sdk with information about your modems.
-
-~~~
-**TODO: URL to list of Aeris supported modems**
-~~~
 
 You must configure the tool for other sdk commands to work properly
 ~~~
@@ -73,8 +75,9 @@ Usage: aeriscli config [OPTIONS]
 Options:
   --modemmfg [ublox|quectel|telit]
                                   Modem manufacturer.
-  --comport [USB0|USB1|USB2|USB3|USB4]
+  --comport [ACM0|S0|S1|USB0|USB1|USB2|USB3|USB4]
                                   Modem COM port.
+  --apn TEXT                      APN to use
   --help                          Show this message and exit.
 ~~~
 
