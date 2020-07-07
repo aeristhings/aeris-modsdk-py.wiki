@@ -1,6 +1,6 @@
 # aerismodsdk python package wiki
 
-This package is intended to provide both an SDK and CLI for common radio modules.
+This package is intended to provide both an SDK and CLI for common radio modules. The package is particularly useful for exploring eDRX and PSM. There are also some special commands for when the module is attached to a pi and that pi gpio ports are used for control of the module.
 
 This is not production code. There is no formal support provided by Aeris for this SDK.
 
