@@ -91,3 +91,12 @@ Enter AT command or type exit
 >>
 ~~~
 
+## Info command
+Used to gather basic information about the radio module
+
+~~~
+$ poetry run aeriscli info
+{'imsi': '311882995001347', 'maker': 'QUECTEL', 'model': 'BG95-M3', 'imei': '864475040480534', 'rev': 'BG95M3LAR02A03'}
+~~~
+
+
