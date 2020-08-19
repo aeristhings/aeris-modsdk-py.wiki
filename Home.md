@@ -6,7 +6,7 @@ This is not production code. There is no formal support provided by Aeris for th
 
 ## Installation
 
-OS environments tested so far: 
+OS environments successfully tested so far: 
 * Raspberry pi
 
 Python environments tested so far:
