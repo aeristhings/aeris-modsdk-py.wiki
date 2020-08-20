@@ -35,6 +35,7 @@ $ poetry run aeriscli
 The --help option can be used at any level to get more information about usage
 
 ~~~
+$ cd ~/aeris-modsdk-py
 $ poetry run aeriscli --help
 
 Usage: aeriscli [OPTIONS] COMMAND [ARGS]...
@@ -64,7 +65,9 @@ Commands:
 ## Configuration command
 For nearly all commands, you will need to configure the sdk with information about your modems.
 
-You must configure the tool for other sdk commands to work properly
+You must configure the tool for other sdk commands to work properly.
+The configuration will be stored locally.
+
 ~~~
 $ poetry run aeriscli config --help
 
