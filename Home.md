@@ -9,6 +9,9 @@ This is not production code. There is no formal support provided by Aeris for th
 OS environments successfully tested so far: 
 * Raspberry pi
 
+OS environments known to fail:
+* macOS
+
 Python environments tested so far:
 * Python 3.7.5 / pip 19.3.1
 
